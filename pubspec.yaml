@@ -1,0 +1,69 @@
+name: brainbuddy
+description: "BrainBuddy - Your Digital Wellness Companion"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  provider: ^6.1.2
+  
+  # Storage
+  shared_preferences: ^2.3.3
+  
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.1
+  
+  # Background Tasks
+  workmanager: ^0.9.0
+  
+  # Charts
+  fl_chart: ^0.70.1
+  
+  # Animations
+  lottie: ^3.3.1
+  
+  # UI
+  google_fonts: ^6.3.3
+  intl: ^0.20.1
+  lucide_icons: ^0.257.0
+  
+  # Utilities
+  permission_handler: ^11.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/icons/brainbuddy.png"
+  adaptive_icon_foreground: "assets/icons/brainbuddy.png"
+  adaptive_icon_background: "assets/icons/brainbuddy.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/brain.json
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
